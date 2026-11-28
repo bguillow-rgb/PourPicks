@@ -17,7 +17,7 @@ relatedSlugs:
   - "what-is-the-bourbon-glut"
   - "what-is-the-bourbon-secondary-market"
   - "how-to-choose-a-bourbon-by-mash-bill"
-  - "how-to-value-a-bourbon-collection"
+  - "how-to-read-bourbon-secondary-market-prices"
 faqs:
   - q: "Do tariffs make domestic bourbon more expensive?"
     a: "Not directly. Tariffs on bourbon are typically retaliatory tariffs imposed by other countries on American exports, not taxes on domestic sales. Domestically, oversupply from slowed exports can actually soften prices. However, input cost increases (grain, energy, packaging) driven by broader tariff environments can gradually push retail prices up over time."
