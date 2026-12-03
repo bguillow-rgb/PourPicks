@@ -14,10 +14,10 @@ quickAnswer: "Open a bourbon bottle when you have a reason to share or savor it,
 publishedAt: "2026-08-02"
 author: "Pour Picks"
 relatedSlugs:
+  - "how-to-manage-open-bourbon-bottles"
   - "what-is-a-daily-dram-bourbon"
   - "bourbon-neat-vs-on-the-rocks-vs-with-water"
   - "does-bourbon-age-in-the-bottle"
-  - "how-to-build-a-bourbon-rotation"
 faqs:
   - q: "Does a sealed bottle of bourbon improve with age?"
     a: "No. Unlike wine, bourbon stops maturing the moment it leaves the barrel. A sealed bottle sitting on your shelf for 10 years will taste essentially the same as it did on release day, assuming it's stored properly away from heat and light."
