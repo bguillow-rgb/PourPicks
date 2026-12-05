@@ -15,9 +15,9 @@ publishedAt: "2026-10-30"
 author: "Pour Picks"
 relatedSlugs:
   - "what-is-a-bourbon-doubler"
+  - "what-is-a-bourbon-thumper-keg"
   - "what-is-a-proof-gallon-bourbon"
   - "how-bourbon-is-made"
-  - "how-to-decode-bourbon-batch-codes"
 faqs:
   - q: "Is a bourbon marriage the same as blending?"
     a: "Not exactly. Blending is the act of combining barrels; marrying is the deliberate rest period that follows, during which the combined whiskeys integrate in a vat or tank before bottling. Some producers skip the rest entirely and bottle immediately after blending."

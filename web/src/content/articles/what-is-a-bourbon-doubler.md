@@ -14,10 +14,10 @@ quickAnswer: "A bourbon doubler is a large copper still used for the second dist
 publishedAt: "2026-11-22"
 author: "Pour Picks"
 relatedSlugs:
+  - "what-is-a-bourbon-thumper-keg"
   - "what-is-a-bourbon-marriage"
   - "how-bourbon-is-made"
   - "pot-still-vs-column-still-bourbon"
-  - "what-is-a-bourbon-cooperage"
 faqs:
   - q: "What is the difference between a doubler and a thumper?"
     a: "Both accomplish the second distillation, but they work differently. A doubler receives low wines as a liquid, then heats and re-distills them conventionally. A thumper receives low wines as hot vapor that bubbles through a small pool of liquid, the 'thumping' sound gives it its name. Doublers are more common at large Kentucky distilleries; thumpers are more typical at pot-still craft operations."
