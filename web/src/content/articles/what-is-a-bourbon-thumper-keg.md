@@ -15,9 +15,9 @@ publishedAt: "2026-12-05"
 author: "Pour Picks"
 relatedSlugs:
   - "what-is-a-bourbon-doubler"
+  - "what-is-proofing-down-bourbon"
   - "pot-still-vs-column-still-bourbon"
   - "what-is-a-bourbon-cooperage"
-  - "what-is-a-bourbon-marriage"
 faqs:
   - q: "Is a thumper keg the same as a doubler?"
     a: "They do a similar job but differ in what they receive. A thumper takes in raw vapor from the pot still, while a doubler is charged with liquid low wines. Both deliver a second distillation in a single run, but thumpers are more common in traditional Appalachian and craft setups, while doublers are standard in many large Kentucky distilleries."

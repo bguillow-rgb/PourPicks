@@ -16,8 +16,8 @@ author: "Pour Picks"
 relatedSlugs:
   - "what-is-a-bourbon-thumper-keg"
   - "what-is-a-bourbon-marriage"
+  - "what-is-proofing-down-bourbon"
   - "how-bourbon-is-made"
-  - "pot-still-vs-column-still-bourbon"
 faqs:
   - q: "What is the difference between a doubler and a thumper?"
     a: "Both accomplish the second distillation, but they work differently. A doubler receives low wines as a liquid, then heats and re-distills them conventionally. A thumper receives low wines as hot vapor that bubbles through a small pool of liquid, the 'thumping' sound gives it its name. Doublers are more common at large Kentucky distilleries; thumpers are more typical at pot-still craft operations."
