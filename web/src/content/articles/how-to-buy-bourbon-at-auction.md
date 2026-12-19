@@ -16,8 +16,8 @@ author: "Pour Picks"
 relatedSlugs:
   - "how-to-buy-bourbon-direct-from-a-distillery"
   - "what-is-a-bourbon-bottle-split"
+  - "how-to-buy-bourbon-during-a-glut"
   - "how-to-grade-bourbon-bottle-condition"
-  - "how-to-sell-bourbon-bottles"
 faqs:
   - q: "What is a buyer's premium at a bourbon auction?"
     a: "A buyer's premium is a fee the auction house adds on top of your winning hammer price, typically 10%-20% depending on the platform. It goes to the auction house, not the seller. Always calculate it into your maximum before bidding."

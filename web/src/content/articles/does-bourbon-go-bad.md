@@ -15,7 +15,7 @@ relatedSlugs:
   - "how-to-manage-open-bourbon-bottles"
   - "does-bourbon-age-in-the-bottle"
   - "how-bourbon-is-made"
-  - "how-to-store-bourbon"
+  - "how-to-buy-bourbon-during-a-glut"
 faqs:
   - q: "Does unopened bourbon expire?"
     a: "No. Bourbon is a distilled spirit at 40% ABV or higher, which is far too strong for the bacteria and microbes that spoil food and wine to survive. A sealed, properly stored bottle does not have an expiration date and will taste essentially the same in twenty years as it does today, provided it has been kept upright, cool, and out of direct light. Whiskey does not age in glass the way it ages in the barrel."

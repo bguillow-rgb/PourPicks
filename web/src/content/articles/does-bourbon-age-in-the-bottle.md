@@ -14,10 +14,10 @@ quickAnswer: "No, bourbon stops aging the moment it leaves the barrel. Unlike wi
 publishedAt: "2026-11-16"
 author: "Pour Picks"
 relatedSlugs:
+  - "how-to-buy-bourbon-during-a-glut"
   - "single-barrel-vs-small-batch-bourbon"
   - "how-does-bourbon-get-its-color"
   - "how-long-is-bourbon-aged"
-  - "should-you-open-or-keep-bourbon-sealed"
 faqs:
   - q: "Does an unopened bourbon bottle get better with age?"
     a: "Not in flavor terms. Bourbon matures through barrel contact, once bottled, that process stops. A properly stored sealed bottle stays stable for decades but won't gain new complexity. Value on the secondary market, however, can increase for rare or discontinued expressions."

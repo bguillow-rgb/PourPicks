@@ -17,7 +17,7 @@ relatedSlugs:
   - "how-to-build-a-bourbon-rotation"
   - "how-to-organize-a-bourbon-collection"
   - "how-to-buy-bourbon-as-a-gift"
-  - "how-to-get-on-a-bourbon-allocation-list"
+  - "how-to-buy-bourbon-during-a-glut"
 faqs:
   - q: "How many bottles should be on a bourbon wish list?"
     a: "Most experienced collectors keep 10-20 bottles on an active wish list, enough to stay engaged across multiple hunt channels without spreading attention too thin. A list longer than 30 tends to become a fantasy inventory rather than an actionable hunting guide."
