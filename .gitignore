@@ -24,3 +24,11 @@ Thumbs.db
 # key reached the public PerfumePicks history in May 2026 through a committed
 # .claude/worktrees/ script and sat there until the August audit rotated it.
 .claude/
+
+# Secrets (GitHub security audit 2026-12-20)
+.env*
+!.env.example
+.secrets/
+*.p8
+*.pem
+token*.json
