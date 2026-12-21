@@ -50,7 +50,7 @@ Ratings and version numbers come from each app's US App Store listing, checked o
 
 | App | Best for | Collection tracking | Scan | Pour picker | Rating (US App Store, Nov 2026) |
 |---|---|---|---|---|---|
-| **[Pour Picks](https://apps.apple.com/us/app/pour-picks/id6764040132)** | **Finding bottles that fit your palate** | **Yes, 5 free** | **AI label read** | **Yes** | **5.0 (13 ratings)** |
+| **[Pour Picks](https://apps.apple.com/us/app/pour-picks/id6764040132)** | **Finding bottles that fit your palate** | **Yes, 7 free** | **AI label read** | **Yes** | **5.0 (13 ratings)** |
 | Distiller | Research and reviews | Lists with values | No | No | 4.72 (4,991 ratings) |
 | OnlyDrams | Community and collection | Yes | Barcode | Yes | 4.86 (10,783 ratings) |
 | BarrelBook | Store-pick details | Yes | Photo, up to 3 | No | 4.82 (813 ratings) |
