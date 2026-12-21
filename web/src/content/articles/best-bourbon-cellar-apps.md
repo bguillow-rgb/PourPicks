@@ -26,7 +26,7 @@ faqs:
   - q: "What is the best bourbon app?"
     a: "I'd pick Pour Picks for most collectors, and I built it, so weigh that. It's the one that learns your palate and tells you what to buy next and what to open tonight. Distiller is the best reference for reading reviews before you buy, and OnlyDrams has the biggest community, with 10,783 ratings in November 2026."
   - q: "Is there a free bourbon tracking app?"
-    a: "Every app in this comparison is free to download. Pour Picks is free for five owned bottles and five label scans, and Cask Club removes both limits for $5.99 a month or $49.99 a year. Whiskey Shelf advertises unlimited bottles, and DramWise says it has no bottle cap."
+    a: "Every app in this comparison is free to download. Pour Picks is free for five owned bottles and seven label scans, and Cask Club removes both limits for $5.99 a month or $49.99 a year. Whiskey Shelf advertises unlimited bottles, and DramWise says it has no bottle cap."
   - q: "Which bourbon app can scan a bottle?"
     a: "Pour Picks reads the label with AI, which works on store picks and bottles with no barcode, and you can fix anything it misreads before it goes in your cellar. BarrelBook reads up to three photos of a bottle. OnlyDrams, BAXUS and WhiskeyMate scan barcodes, and Whiskybase handles labels or barcodes."
   - q: "Is there an app that tells you what bourbon to pour tonight?"
@@ -72,7 +72,7 @@ Most bourbon apps answer "what do I have?" Pour Picks also answers "what should 
 - **Bourbon Concierge.** Enter a bottle you love and it finds the closest matches in the catalog.
 - **Reviews.** Rate the nose, palate and finish on anything you pour. Reviews are free for everyone.
 
-Pour Picks is free to download on iPhone. The free version holds five owned bottles and five label scans. Cask Club, the paid membership, is $5.99 a month or $49.99 a year. It removes both limits and adds Wishlist and Finished shelves and Precision Match (10 questions, your top 10 bottles, and why each one fits). Food pairings on every bottle page are free for everyone.
+Pour Picks is free to download on iPhone. The free version holds five owned bottles and seven label scans. Cask Club, the paid membership, is $5.99 a month or $49.99 a year. It removes both limits and adds Wishlist and Finished shelves and Precision Match (10 questions, your top 10 bottles, and why each one fits). Food pairings on every bottle page are free for everyone.
 
 There's no Android version yet, and there's no community review feed. If reading other people's reviews before you buy is what you want, Distiller and OnlyDrams cover that.
 
