@@ -1,4 +1,4 @@
-import { bottleArt } from './bottle-art.js';
+import { shelfArt } from './bottle-art.js';
 
 const API = 'https://nqnigdqkcvrziwcbgily.supabase.co/rest/v1/rpc/get_shared_shelf';
 // The app's public key. It is meant to be seen; the database decides what it may read.
@@ -47,7 +47,7 @@ function stars(value) {
   return el;
 }
 
-function tile(b) {
+function tile(b, art) {
   const li = make('li');
   const wall = make('div', 'wall');
   const words = make('div', 'words');
@@ -59,7 +59,7 @@ function tile(b) {
     .join(' · ');
   if (line) words.append(make('p', 'line', line));
   if (b.stars) words.append(stars(Number(b.stars)));
-  const drawn = () => svg(bottleArt(b, 'Baskerville, Georgia, serif'));
+  const drawn = () => svg(art);
   if (b.photo) {
     const img = make('img');
     const credit = b.credit ? make('p', 'credit', `Photo: ${b.credit}`) : null;
@@ -86,10 +86,11 @@ function show(shelf) {
   document.title = shelf.name ? `${shelf.name} on Pour Picks` : title;
   $('note').textContent = n === 0 ? 'No bottles on this shelf yet.' : n === 1 ? '1 bottle' : `${n} bottles`;
   $('retry').hidden = true;
-  $('shelf').replaceChildren(...shelf.bottles.map(tile));
+  const art = shelfArt(shelf.bottles, 'Baskerville, Georgia, serif');
+  $('shelf').replaceChildren(...shelf.bottles.map((b, i) => tile(b, art[i])));
   $('shelf').hidden = n === 0;
   const drawn = shelf.bottles.some((b) => !b.photo);
-  $('credits').textContent = drawn ? 'Some bottles are drawn because we have no photo we can use here. The labels are made up.' : '';
+  $('credits').textContent = drawn ? "Drawn bottles stand in where we don't have a photo. They aren't the real labels." : '';
   $('credits').hidden = !drawn;
 }
 

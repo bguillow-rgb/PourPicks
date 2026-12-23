@@ -41,7 +41,7 @@ const STYLES = {
     beer: [['tall'], '#8A4A1C'],
     other: [['classic', 'slope', 'cylinder'], '#9A6434'],
 };
-// [paper, ink, second color]
+// [paper, ink, second color]. The first, seventh and tenth read as the same cream.
 const LABELS = [
     ['#EFE3C8', '#3A2418', '#8C2F26'],
     ['#1D1A19', '#D9B56C', '#D9B56C'],
@@ -79,19 +79,58 @@ function body([nw, nt, nb, sh, bw, base, c], inset = 0, from = nt) {
         `Q${50 - b} ${end} ${50 - b + r} ${end}H${50 + b - r}Q${50 + b} ${end} ${50 + b} ${end - r}` +
         `L${50 + w} ${sh}C${50 + w} ${sh - c} ${50 + n} ${nb + c} ${50 + n} ${nb}V${from}Z`);
 }
+const CREAM = [0, 6, 9];
+const sameColor = (a, b) => a === b || (CREAM.includes(a) && CREAM.includes(b));
+const DIGITS = { two: '2', three: '3', four: '4', five: '5', six: '6', seven: '7', eight: '8', nine: '9' };
+const SMALL_WORDS = /^(the|of|and|de|la|co|company|distillery|distillers|distilling|spirits|brands|whiskey|whisky)$/;
+/** What fits on the label: BT, 4R, MM, or a short name in full. */
+export function initials(brand) {
+    const plain = brand
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '')
+        .replace(/['\u2019]s\b/gi, '')
+        .replace(/['\u2019.]/g, '')
+        .replace(/([a-z])([A-Z])/g, '$1 $2'); // WhistlePig is WP
+    const words = plain.toLowerCase().match(/[a-z0-9]+/g) ?? [];
+    const main = words.filter((w) => !SMALL_WORDS.test(w));
+    const use = main.length ? main : words;
+    if (use.length === 0)
+        return 'PP';
+    if (use.length === 1)
+        return (use[0].length <= 6 ? use[0] : use[0].slice(0, 2)).toUpperCase();
+    return use
+        .slice(0, 3)
+        .map((w) => DIGITS[w] ?? (/^\d{1,2}$/.test(w) ? w : w[0]))
+        .join('')
+        .slice(0, 4)
+        .toUpperCase();
+}
+const styleOf = (style) => STYLES[style ?? ''] ?? STYLES.other;
+const brandOf = ({ name, maker }) => (maker || name).trim();
+function labelFor(b, taken) {
+    let pick = (hash(brandOf(b).toLowerCase()) >>> 4) % LABELS.length;
+    for (let i = 0; i < LABELS.length; i++, pick = (pick + 1) % LABELS.length) {
+        // Skip labels that would vanish into the liquid, and the ones next to it.
+        if (gap(LABELS[pick][0], styleOf(b.style)[1]) >= 95 && !taken.some((t) => sameColor(t, pick)))
+            break;
+    }
+    return pick;
+}
+/** A whole shelf in order. No label color repeats within six bottles, a full row of the page. */
+export function shelfArt(bottles, font) {
+    const picks = [];
+    for (const b of bottles)
+        picks.push(labelFor(b, picks.slice(-5)));
+    return bottles.map((b, i) => bottleArt(b, font, picks[i]));
+}
 /** One bottle in a 100 x 200 box, standing on y = 194. Drawn for a light wall. */
-export function bottleArt({ name, maker, style }, font = 'serif') {
-    const brand = (maker || name).trim().toLowerCase();
-    const own = hash(name.trim().toLowerCase());
-    const kin = hash(brand);
-    const [shapes, liquid] = STYLES[style ?? ''] ?? STYLES.other;
+export function bottleArt(b, font = 'serif', label = labelFor(b, [])) {
+    const own = hash(b.name.trim().toLowerCase());
+    const kin = hash(brandOf(b).toLowerCase());
+    const [shapes, liquid] = styleOf(b.style);
     const shape = SHAPES[shapes[kin % shapes.length]];
     const [nw, nt, nb, sh, bw, base] = shape;
-    // Skip labels that would vanish into the liquid.
-    let pick = (kin >>> 4) % LABELS.length;
-    while (gap(LABELS[pick][0], liquid) < 95)
-        pick = (pick + 1) % LABELS.length;
-    const [paper, ink, second] = LABELS[pick];
+    const [paper, ink, second] = LABELS[label];
     const cap = CAPS[(kin >>> 9) % CAPS.length];
     const clear = liquid === CLEAR;
     const out = [];
@@ -128,12 +167,13 @@ export function bottleArt({ name, maker, style }, font = 'serif') {
     }
     else
         out.push(`<ellipse cx="50" cy="${ly + lh / 2}" rx="${lw}" ry="${lh / 2}" fill="${paper}"/>`);
-    // One letter, a rule and two lines that stand in for small print.
-    const letter = (/[A-Z0-9]/.exec(brand.replace(/^the /, '').toUpperCase()) ?? ['P'])[0];
+    // Initials, a rule and a line that stands in for small print.
+    const text = initials(brandOf(b));
+    const size = Math.min([0, 18, 15, 13][text.length] ?? 13, (lw * 1.75) / (text.length * 0.8));
     const mid = ly + lh / 2;
     if (own % 2 === 0)
-        out.push(`<circle cx="50" cy="${mid - 6}" r="13" fill="none" stroke="${second}" stroke-width="1"/>`);
-    out.push(`<text x="50" y="${mid + 0.5}" fill="${ink}" font-family="${font}" font-size="18" font-weight="700" text-anchor="middle">${letter}</text>`);
+        out.push(`<path d="M${50 - lw * 0.3} ${mid - 18}H${50 + lw * 0.3}" stroke="${second}" stroke-width="1.6"/>`);
+    out.push(`<text x="50" y="${(mid - 5 + size * 0.36).toFixed(1)}" fill="${ink}" font-family="${font}" font-size="${size.toFixed(1)}" font-weight="700" text-anchor="middle">${text}</text>`);
     out.push(`<path d="M${50 - lw * 0.55} ${mid + 13}H${50 + lw * 0.55}" stroke="${second}" stroke-width="1.6"/>`);
     out.push(`<path d="M${50 - lw * 0.4} ${mid + 18}H${50 + lw * 0.4}" stroke="${ink}" stroke-opacity="0.6" stroke-width="1"/>`);
     // Light down the left, shade down the right.
