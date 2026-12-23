@@ -14,10 +14,10 @@ quickAnswer: "Finished bourbon is fully matured straight bourbon transferred int
 publishedAt: "2026-11-21"
 author: "Pour Picks"
 relatedSlugs:
+  - "what-is-sherry-cask-finished-bourbon"
   - "what-is-double-oaked-bourbon"
   - "what-is-mizunara-oak-bourbon"
   - "what-is-port-barrel-finished-bourbon"
-  - "what-is-bourbon-cask-finishing"
 faqs:
   - q: "Is finished bourbon still considered bourbon?"
     a: "Technically, no, not in the strict regulatory sense. Because bourbon must age in new charred oak, any subsequent time in a used cask (port, sherry, rum, etc.) moves the product outside the standard bourbon definition. The TTB classifies finished expressions as distilled spirits specialties, though the label may still prominently read 'Straight Bourbon Finished in [Cask Type].' The base spirit started as bourbon and must meet all bourbon requirements before finishing begins."
