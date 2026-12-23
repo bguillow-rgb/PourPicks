@@ -287,3 +287,21 @@ hr.footer-rule, .footer, .footer-nav { display: none; }
   .gallery { margin-top: 24px; }
 }
 .sticky-section > *, .split > * { min-width: 0; }
+
+/* Bottle guides (/bottles) */
+.bottle-page > * { max-width: 860px; }
+.bottle-page h2 { font-size: 30px; line-height: 1.15; margin: 52px 0 14px; }
+@media (max-width: 759px) { .bottle-page h2 { font-size: 26px; margin-top: 40px; } }
+.bottle-page .crumb { font-size: 14px; margin: 0 0 12px; }
+.bottle-top { margin: 32px 0 0; }
+.bottle-facts th { width: 34%; text-align: left; vertical-align: top; text-transform: none; }
+.bottle-top figure { margin: 24px 0 0; }
+.bottle-top figure img { display: block; width: 100%; height: auto; border-radius: 12px; }
+.bottle-top figcaption { font-size: 13px; color: var(--muted); margin: 8px 0 0; }
+.bottle-list { list-style: none; padding: 0; }
+.bottle-list li { display: flex; justify-content: space-between; gap: 16px; padding: 10px 0; border-bottom: 1px solid var(--hairline); }
+.bottle-list span { color: var(--muted); white-space: nowrap; }
+@media (min-width: 760px) {
+  .bottle-top.has-photo { display: grid; grid-template-columns: 1fr 260px; gap: 32px; align-items: start; }
+  .bottle-top.has-photo figure { margin: 0; }
+}

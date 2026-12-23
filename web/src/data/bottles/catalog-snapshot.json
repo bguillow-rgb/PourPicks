@@ -1,0 +1,532 @@
+{
+ "pulled": "2026-12-23",
+ "bottles": {
+  "45c8cc52": {
+   "flavors": [
+    "vanilla",
+    "caramel",
+    "brown_sugar",
+    "oak"
+   ],
+   "pairings": []
+  },
+  "fff41840": {
+   "flavors": [
+    "honey",
+    "citrus",
+    "baking_spice",
+    "caramel"
+   ],
+   "pairings": []
+  },
+  "95a8e20f": {
+   "flavors": [
+    "caramel",
+    "oak",
+    "cinnamon",
+    "toffee"
+   ],
+   "pairings": []
+  },
+  "daf66d5a": {
+   "flavors": [
+    "toffee",
+    "honey",
+    "dried_fruit",
+    "oak"
+   ],
+   "pairings": []
+  },
+  "efacbb96": {
+   "flavors": [
+    "caramel",
+    "vanilla",
+    "corn",
+    "white_pepper"
+   ],
+   "pairings": []
+  },
+  "e5aa0b1b": {
+   "flavors": [
+    "caramel",
+    "oak",
+    "leather",
+    "vanilla"
+   ],
+   "pairings": []
+  },
+  "324b20df": {
+   "flavors": [
+    "caramel",
+    "dark_chocolate",
+    "baking_spice",
+    "leather",
+    "char"
+   ],
+   "pairings": []
+  },
+  "f95ede6c": {
+   "flavors": [
+    "honey",
+    "vanilla",
+    "bread",
+    "oak"
+   ],
+   "pairings": []
+  },
+  "db0a8044": {
+   "flavors": [
+    "oak",
+    "vanilla",
+    "brown_butter",
+    "honey"
+   ],
+   "pairings": []
+  },
+  "0074941c": {
+   "flavors": [
+    "caramel",
+    "vanilla",
+    "oak",
+    "cinnamon"
+   ],
+   "pairings": []
+  },
+  "d33f21c5": {
+   "flavors": [
+    "caramel",
+    "cinnamon",
+    "oak",
+    "vanilla"
+   ],
+   "pairings": []
+  },
+  "15defe6b": {
+   "flavors": [
+    "caramel",
+    "vanilla",
+    "honey",
+    "baking_spice",
+    "cherry"
+   ],
+   "pairings": []
+  },
+  "53ba62ef": {
+   "flavors": [
+    "caramel",
+    "vanilla",
+    "honey",
+    "citrus",
+    "baking_spice"
+   ],
+   "pairings": []
+  },
+  "9ad281fd": {
+   "flavors": [
+    "rye_spice",
+    "cinnamon",
+    "clove",
+    "vanilla"
+   ],
+   "pairings": []
+  },
+  "aec27b61": {
+   "flavors": [
+    "toasted_oak",
+    "vanilla",
+    "caramel",
+    "cinnamon"
+   ],
+   "pairings": []
+  },
+  "8b7365df": {
+   "flavors": [
+    "oak",
+    "cocoa",
+    "stewed_fruit",
+    "leather"
+   ],
+   "pairings": []
+  },
+  "76e468f9": {
+   "flavors": [
+    "caramel",
+    "honey",
+    "bread",
+    "vanilla"
+   ],
+   "pairings": []
+  },
+  "255df63d": {
+   "flavors": [
+    "caramel",
+    "vanilla",
+    "oak",
+    "baking_spice",
+    "cherry"
+   ],
+   "pairings": []
+  },
+  "0251afbb": {
+   "flavors": [
+    "rye_spice",
+    "clove",
+    "oak",
+    "mint"
+   ],
+   "pairings": []
+  },
+  "4864e0c6": {
+   "flavors": [
+    "corn",
+    "caramel",
+    "vanilla",
+    "oak"
+   ],
+   "pairings": []
+  },
+  "6f5c8955": {
+   "flavors": [
+    "honey",
+    "vanilla",
+    "baking_spice",
+    "caramel",
+    "butter"
+   ],
+   "pairings": [
+    {
+     "item": "Grilled pork chops with apple chutney",
+     "reason": "Wheat's honeyed sweetness echoes the fruit and caramelized pork."
+    },
+    {
+     "item": "Almond croissant",
+     "reason": "Buttery pastry mirrors the soft wheat grain and vanilla."
+    },
+    {
+     "item": "Iced coffee with cream",
+     "reason": "Light body and baking spice complement cold brew's smoothness."
+    }
+   ]
+  },
+  "6b5147ff": {
+   "flavors": [
+    "dark_fruit",
+    "oak",
+    "leather",
+    "baking_spice"
+   ],
+   "pairings": []
+  },
+  "640bf4f0": {
+   "flavors": [
+    "caramel",
+    "vanilla",
+    "tobacco",
+    "leather",
+    "oak"
+   ],
+   "pairings": []
+  },
+  "f38149d1": {
+   "flavors": [
+    "caramel",
+    "vanilla",
+    "baking_spice",
+    "dark_fruit"
+   ],
+   "pairings": []
+  },
+  "4a94b2d6": {
+   "flavors": [
+    "caramel",
+    "mocha",
+    "baking_spice",
+    "oak"
+   ],
+   "pairings": []
+  },
+  "40c43c73": {
+   "flavors": [
+    "banana",
+    "brown_sugar",
+    "oak",
+    "vanilla"
+   ],
+   "pairings": []
+  },
+  "757664a9": {
+   "flavors": [
+    "caramel",
+    "vanilla",
+    "dark_fruit",
+    "citrus"
+   ],
+   "pairings": []
+  },
+  "7e80a479": {
+   "flavors": [
+    "rye_spice",
+    "pepper",
+    "oak",
+    "caramel"
+   ],
+   "pairings": []
+  },
+  "2664f0d9": {
+   "flavors": [
+    "cinnamon",
+    "ripe_fruit",
+    "oak",
+    "vanilla"
+   ],
+   "pairings": []
+  },
+  "bce5cf04": {
+   "flavors": [
+    "cherry",
+    "cocoa",
+    "rye_spice",
+    "cinnamon"
+   ],
+   "pairings": []
+  },
+  "9c424c42": {
+   "flavors": [
+    "baking_spice",
+    "dark_fruit",
+    "oak",
+    "caramel"
+   ],
+   "pairings": []
+  },
+  "9164c30c": {
+   "flavors": [
+    "caramel",
+    "spice",
+    "oak",
+    "tobacco"
+   ],
+   "pairings": []
+  },
+  "49c9799d": {
+   "flavors": [
+    "rye_spice",
+    "caramel",
+    "oak",
+    "vanilla"
+   ],
+   "pairings": [
+    {
+     "item": "Aged Gouda waffle cone",
+     "reason": "Against nutty, salted Gouda, the vanilla comes across extra sweet."
+    },
+    {
+     "item": "Italian sub",
+     "reason": "Rye spice cuts through all those rich, salty deli meats."
+    },
+    {
+     "item": "Spicy green beans with minced pork",
+     "reason": "Caramel in this bourbon gives the spicy pork a sweet finish."
+    }
+   ]
+  },
+  "bea4dcc8": {
+   "flavors": [
+    "mint",
+    "rye_spice",
+    "oak",
+    "pepper"
+   ],
+   "pairings": []
+  },
+  "489fa9a1": {
+   "flavors": [
+    "caramel",
+    "vanilla",
+    "oak",
+    "honey",
+    "baking_spice"
+   ],
+   "pairings": []
+  },
+  "4ff8c9be": {
+   "flavors": [
+    "caramel",
+    "vanilla",
+    "honey",
+    "baking_spice",
+    "cream"
+   ],
+   "pairings": []
+  },
+  "6f4c3679": {
+   "flavors": [
+    "caramel",
+    "stone_fruit",
+    "oak",
+    "vanilla"
+   ],
+   "pairings": []
+  },
+  "3551e944": {
+   "flavors": [
+    "caramel",
+    "cornbread",
+    "oak",
+    "vanilla"
+   ],
+   "pairings": []
+  },
+  "986b3e78": {
+   "flavors": [
+    "caramel",
+    "rye_spice",
+    "vanilla",
+    "baking_spice",
+    "honey"
+   ],
+   "pairings": [
+    {
+     "item": "Sloppy joe",
+     "reason": "Rye spice adds a nice kick to the sweet, tangy beef."
+    },
+    {
+     "item": "Fresh pears",
+     "reason": "Each juicy slice tastes lovely beside the bourbon's honey and vanilla."
+    },
+    {
+     "item": "Chicken tikka masala",
+     "reason": "With warm spices in its creamy sauce, it matches the baking spice."
+    }
+   ]
+  },
+  "24e32970": {
+   "flavors": [
+    "caramel",
+    "rye_spice",
+    "oak"
+   ],
+   "pairings": []
+  },
+  "0ec5f889": {
+   "flavors": [
+    "honey",
+    "oak",
+    "caramel",
+    "spice"
+   ],
+   "pairings": []
+  },
+  "fea36c32": {
+   "flavors": [
+    "leather",
+    "oak",
+    "pepper",
+    "caramel"
+   ],
+   "pairings": []
+  },
+  "24321ccd": {
+   "flavors": [
+    "oak",
+    "caramel",
+    "char",
+    "tobacco"
+   ],
+   "pairings": []
+  },
+  "83983fc7": {
+   "flavors": [
+    "caramel",
+    "oak",
+    "vanilla",
+    "baking_spice",
+    "char"
+   ],
+   "pairings": []
+  },
+  "ccc7b899": {
+   "flavors": [
+    "char",
+    "leather",
+    "oak",
+    "dark_fruit"
+   ],
+   "pairings": []
+  },
+  "a492adc9": {
+   "flavors": [
+    "vanilla",
+    "caramel",
+    "honey"
+   ],
+   "pairings": []
+  },
+  "3caac8d6": {
+   "flavors": [
+    "caramel",
+    "vanilla",
+    "toasted_spice",
+    "oak"
+   ],
+   "pairings": []
+  },
+  "3402d2a9": {
+   "flavors": [
+    "vanilla",
+    "honey",
+    "toffee",
+    "baking_spice"
+   ],
+   "pairings": []
+  },
+  "743c62d2": {
+   "flavors": [
+    "caramel",
+    "vanilla",
+    "oak"
+   ],
+   "pairings": [
+    {
+     "item": "Pecan pie",
+     "reason": "Toasted pecans and gooey filling match this bourbon's oak and caramel."
+    },
+    {
+     "item": "Cream cheese and pepper jelly",
+     "reason": "You get tang and heat first, then mellow caramel from the bourbon."
+    },
+    {
+     "item": "Crawfish boil",
+     "reason": "Against spicy, salty crawfish, the vanilla here comes across extra sweet."
+    }
+   ]
+  },
+  "4bcd95dc": {
+   "flavors": [
+    "honey",
+    "mint",
+    "floral",
+    "vanilla"
+   ],
+   "pairings": []
+  },
+  "8f3f25cc": {
+   "flavors": [
+    "caramel",
+    "fruit",
+    "oak",
+    "vanilla"
+   ],
+   "pairings": []
+  },
+  "f5a089bf": {
+   "flavors": [
+    "caramel",
+    "oak",
+    "tobacco",
+    "dark_fruit"
+   ],
+   "pairings": []
+  }
+ }
+}

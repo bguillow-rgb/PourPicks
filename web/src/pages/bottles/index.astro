@@ -1,0 +1,48 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Footer from '../../components/Footer.astro';
+import BreadcrumbSchema from '../../components/schema/BreadcrumbSchema.astro';
+import { SITE } from '../../consts';
+import { BOTTLES } from '../../data/bottles';
+
+const makers = [...new Set(BOTTLES.map((b) => b.maker))].sort();
+const title = 'Bourbon and Rye Bottle Guides: Proof, Age and Mash Bill';
+const description = "Guides to well-known bourbons and ryes: proof, age, mash bill where the maker publishes it, the maker's tasting notes and three bottles to compare.";
+const list = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: title,
+  description,
+  url: `${SITE.url}/bottles`,
+  inLanguage: SITE.locale,
+  mainEntity: {
+    '@type': 'ItemList',
+    itemListElement: BOTTLES.map((b, i) => ({ '@type': 'ListItem', position: i + 1, name: b.name, url: `${SITE.url}/bottles/${b.slug}` })),
+  },
+};
+---
+<BaseLayout title={title} appendBrand={false} description={description} path="/bottles">
+  <Fragment slot="head">
+    <BreadcrumbSchema crumbs={[{ name: 'Bottles', url: `${SITE.url}/bottles` }]} />
+    <script type="application/ld+json" set:html={JSON.stringify(list)} />
+  </Fragment>
+  <main class="page bottle-page">
+    <h1>Bottle guides</h1>
+    <p>
+      What the maker says about each bottle, checked against the maker's own page and linked at the bottom.
+      When a distillery keeps its recipe or age to itself, the guide says that too. For what to eat with a
+      bourbon, see the <a href="/pairings">pairing guides</a>.
+    </p>
+    {makers.map((m) => (
+      <Fragment>
+        <h2>{m}</h2>
+        <ul class="bottle-list">
+          {BOTTLES.filter((b) => b.maker === m).map((b) => (
+            <li><a href={`/bottles/${b.slug}`}>{b.name}</a><span>{b.proofNum ? `${b.proof} proof` : 'Proof varies'}</span></li>
+          ))}
+        </ul>
+      </Fragment>
+    ))}
+  </main>
+  <Footer />
+</BaseLayout>
