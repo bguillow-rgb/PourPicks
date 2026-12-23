@@ -1,0 +1,45 @@
+@font-face { font-family: Baskerville; src: url(baskerville.woff2) format('woff2'); font-weight: 700; font-display: swap; }
+@font-face { font-family: Outfit; src: url(outfit.woff2) format('woff2'); font-weight: 400; font-display: swap; }
+@font-face { font-family: Outfit; src: url(outfit-600.woff2) format('woff2'); font-weight: 600; font-display: swap; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+[hidden] { display: none !important; }
+body { background: #0F0B09; color: #EDE4D3; font: 400 16px/1.5 Outfit, -apple-system, 'Segoe UI', sans-serif; min-height: 100vh; display: flex; flex-direction: column; -webkit-text-size-adjust: 100%; }
+a { color: #C9A56C; }
+header { padding: 24px 20px 0; text-align: center; }
+header a { color: #B08D57; text-decoration: none; font-weight: 600; font-size: 12px; letter-spacing: 5px; }
+main { width: 100%; max-width: 1040px; margin: 0 auto; padding: 28px 16px 40px; flex: 1; }
+h1 { font: 700 30px/1.25 Baskerville, Georgia, serif; text-align: center; overflow-wrap: anywhere; text-wrap: balance; }
+#note { text-align: center; color: #B7AA92; max-width: 34em; margin: 10px auto 28px; }
+button { display: block; margin: 0 auto; background: #B08D57; color: #0F0B09; border: 0; border-radius: 4px; padding: 14px 30px; font: inherit; font-weight: 600; cursor: pointer; }
+:focus-visible { outline: 2px solid #EDE4D3; outline-offset: 3px; }
+
+/* A light wall behind the bottles, so photos on white and drawings sit together. */
+#shelf { list-style: none; padding-right: 1px; display: grid; grid-template-columns: repeat(3, 1fr); row-gap: 28px; }
+#shelf li { display: flex; flex-direction: column; min-width: 0; }
+/* The extra pixel closes the hairline between columns of uneven width. */
+.wall { margin-right: -1px; background: linear-gradient(to top, #3A2417 3px, #6B4528 3px 12px, #F3EFE6 12px); overflow: hidden; height: 193px; padding: 14px 6px 12px; display: flex; align-items: flex-end; justify-content: center; }
+.wall svg { height: 176px; width: 88px; max-width: 100%; margin-bottom: -5px; }
+/* Catalog photos are squares with the bottle in the middle, on this cream or on
+   white. Brightness turns the cream to white, multiply makes white disappear. */
+.wall img { flex: none; height: 180px; width: 180px; margin-bottom: -7px; filter: brightness(1.11); mix-blend-mode: multiply; }
+.words { padding: 14px 6px 0; }
+.name { font-weight: 600; font-size: 14px; line-height: 1.3; overflow-wrap: break-word; }
+.line, .credit { color: #B7AA92; font-size: 13px; line-height: 1.4; margin-top: 3px; }
+.credit { font-size: 12px; }
+.stars { height: 14px; width: 78px; margin-top: 5px; display: block; }
+@media (min-width: 700px) {
+  main { padding: 36px 28px 56px; }
+  h1 { font-size: 40px; }
+  #shelf { grid-template-columns: repeat(6, 1fr); row-gap: 40px; }
+  .wall { height: 233px; }
+  .wall svg { height: 212px; width: 106px; }
+  .wall img { height: 220px; width: 220px; margin-bottom: -9px; }
+  .words { padding: 16px 10px 0; }
+}
+
+footer { border-top: 1px solid rgba(176, 141, 87, .25); padding: 32px 20px 44px; text-align: center; color: #B7AA92; font-size: 14px; }
+footer p { max-width: 40em; margin: 0 auto; }
+#credits { margin-bottom: 24px; }
+.made { font-size: 16px; color: #EDE4D3; }
+.get { display: inline-block; margin: 18px 0 26px; background: #B08D57; color: #0F0B09; text-decoration: none; font-weight: 600; font-size: 16px; padding: 13px 28px; border-radius: 4px; }
+.noscript { text-align: center; padding: 0 20px 40px; }
