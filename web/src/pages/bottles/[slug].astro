@@ -1,0 +1,130 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Footer from '../../components/Footer.astro';
+import QuickAnswer from '../../components/QuickAnswer.astro';
+import FAQ from '../../components/FAQ.astro';
+import BreadcrumbSchema from '../../components/schema/BreadcrumbSchema.astro';
+import { SITE, PAIRING_CATEGORIES } from '../../consts';
+import { BOTTLES, CHECKED, bottle } from '../../data/bottles';
+import { bottleTitle } from '../../data/bottles/title';
+import snapshot from '../../data/bottles/catalog-snapshot.json';
+import pairingPages from '../../data/pairings.json';
+
+export function getStaticPaths() {
+  return BOTTLES.map((b) => ({ params: { slug: b.slug }, props: { b } }));
+}
+const { b } = Astro.props;
+const path = `/bottles/${b.slug}`;
+const url = `${SITE.url}${path}`;
+const title = bottleTitle(b.name, b.grain);
+const { flavors, pairings } = snapshot.bottles[b.id];
+
+// Pairing guides that cover the same bottle under a different catalog id.
+const SAME_BOTTLE = {
+  'buffalo-trace': 'buffalo-trace',
+  'eagle-rare-10': 'buffalo-trace-eagle-rare',
+  'elijah-craig-small-batch': 'heaven-hill-elijah-craig-small-batch',
+  'knob-creek-9': 'knob-creek-9',
+};
+const guide = pairingPages.find((p) => PAIRING_CATEGORIES.includes(p.category)
+  && (p.id.startsWith(b.id) || p.slug === SAME_BOTTLE[b.slug]));
+
+const round = (n) => String(Math.round(n * 100) / 100);
+const facts = [
+  ['Made by', b.maker],
+  ['Style', b.style],
+  ['Proof', b.proofNum ? `${b.proof} (${round(b.proofNum / 2)}% alcohol)` : b.proof],
+  ['Age', b.age],
+  ['Grain', b.grain],
+  // A US standard drink is 0.6 fl oz of pure alcohol.
+  ...(b.proofNum ? [['A 1.5 oz pour', `About ${(1.5 * b.proofNum / 200 / 0.6).toFixed(1)} US standard drinks`]] : []),
+  ...(b.price ? [['List price', `${b.price.amount} on ${b.price.by}`]] : []),
+];
+const checked = new Date(`${CHECKED}T12:00:00Z`)
+  .toLocaleDateString('en-US', { dateStyle: 'long', timeZone: 'UTC' });
+
+// Not Product: the site doesn't sell bottles, and a Product with no offer or
+// review is an error in Search Console. No rating markup for the same reason.
+const page = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  '@id': url,
+  url,
+  name: title,
+  description: b.desc,
+  inLanguage: SITE.locale,
+  dateModified: CHECKED,
+  about: { '@type': 'Thing', name: b.name, description: `${b.style} from ${b.maker}` },
+  ...(b.photo ? { primaryImageOfPage: { '@type': 'ImageObject', url: `${SITE.url}/bottles/${b.photo.file}`, creditText: b.photo.credit } } : {}),
+  publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url },
+  speakable: { '@type': 'SpeakableSpecification', cssSelector: ['#quick-answer'] },
+};
+---
+<BaseLayout title={title} appendBrand={false} description={b.desc} path={path}>
+  <Fragment slot="head">
+    <BreadcrumbSchema crumbs={[{ name: 'Bottles', url: `${SITE.url}/bottles` }, { name: b.name, url }]} />
+    <script type="application/ld+json" set:html={JSON.stringify(page)} />
+  </Fragment>
+
+  <main class="page bottle-page">
+    <p class="crumb"><a href="/bottles">Bottles</a> / {b.maker}</p>
+    <h1>{b.name}</h1>
+    <QuickAnswer text={b.quick} />
+
+    <div class:list={['bottle-top', { 'has-photo': b.photo }]}>
+      <table class="bottle-facts">
+        <tbody>
+          {facts.map(([k, v]) => <tr><th scope="row">{k}</th><td>{v}</td></tr>)}
+        </tbody>
+      </table>
+      {b.photo && (
+        <figure>
+          <img src={`/bottles/${b.photo.file}`} alt={b.photo.alt} width="720" height="720" decoding="async" />
+          <figcaption>{b.photo.creditUrl ? <a href={b.photo.creditUrl}>{b.photo.credit}</a> : b.photo.credit}</figcaption>
+        </figure>
+      )}
+    </div>
+
+    {b.sections.map(([q, ...paras]) => (
+      <Fragment><h2>{q}</h2>{paras.map((p) => <p>{p}</p>)}</Fragment>
+    ))}
+
+    <h2>What does {b.name} taste like?</h2>
+    <p>{b.notes}</p>
+    {flavors.length > 0 && (
+      <p>In the Pour Picks catalog it's tagged {flavors.map((f) => f.replace(/_/g, ' ')).join(', ')}. Those tags are our estimate for matching bottles, and they aren't tasting notes.</p>
+    )}
+
+    {pairings.length > 0 && (
+      <Fragment>
+        <h2>What food goes with {b.name}?</h2>
+        <ul>{pairings.map((p) => <li><strong>{p.item}</strong>: {p.reason}</li>)}</ul>
+      </Fragment>
+    )}
+    {guide && <p>There's more in the <a href={`/pairings/${guide.slug}`}>{b.name} food pairing guide</a>.</p>}
+
+    <h2>Which bottles are similar?</h2>
+    <ul>
+      {b.similar.map(([slug, why]) => (
+        <li><a href={`/bottles/${slug}`}>{bottle(slug).name}</a>. {why}</li>
+      ))}
+    </ul>
+
+    <h2>Do you own a bottle?</h2>
+    <p>
+      Pour Picks is an iPhone app for keeping track of what's on your shelf. Scan the label or search for {b.name},
+      add it to your cellar, and rate it when you open it. The free version holds 5 bottles and 7 label scans.
+    </p>
+    <p><a class="btn" href={SITE.appStoreUrl}>Download on the App Store</a></p>
+
+    <FAQ faqs={b.faqs.map(([q, a]) => ({ q, a }))} heading="Common questions" />
+
+    <h2>Sources</h2>
+    <p>
+      Checked {checked}. The tasting notes are the maker's, reworded. If the maker doesn't publish something, the page says so.
+      {b.price ? ' The price is the one the maker lists, and stores set their own.' : ''}
+    </p>
+    <ul>{b.sources.map(([label, href]) => <li><a href={href} rel="noopener">{label}</a></li>)}</ul>
+  </main>
+  <Footer band={false} />
+</BaseLayout>

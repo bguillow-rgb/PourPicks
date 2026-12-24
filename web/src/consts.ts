@@ -93,6 +93,7 @@ export const FOOTER_NAV = [
   { label: 'Home', href: '/' },
   { label: 'Features', href: '/features' },
   { label: 'Articles', href: '/articles' },
+  { label: 'Bottles', href: '/bottles' },
   { label: 'Pairings', href: '/pairings' },
   { label: 'About', href: '/about' },
   { label: 'Press', href: '/press' },

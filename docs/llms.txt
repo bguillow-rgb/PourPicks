@@ -10,6 +10,7 @@
 ## Site
 - [Home](https://pourpicks.app/): app overview, features, FAQ
 - [Bourbon Inventory App](https://pourpicks.app/bourbon-inventory-app): what the iPhone app does, pricing (free, or Cask Club at $5.99/month or $49.99/year), how label-photo scanning works (no barcode scanner), and a comparison with OnlyDrams, BarrelBook and Bourboneur
+- [Bottle Guides](https://pourpicks.app/bottles): proof, age, mash bill and the maker's tasting notes for individual bourbons and ryes, with sources
 - [Bourbon Food Pairings](https://pourpicks.app/pairings): food pairings for individual bourbons, each with the reason it works, plus flavor profiles
 - [About](https://pourpicks.app/about): who runs Pour Picks, editorial standards, what the app is and is not
 - [Articles](https://pourpicks.app/articles): guides for bourbon collectors (storage, oxidation, valuation, identification)
