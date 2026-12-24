@@ -27,8 +27,15 @@ const scale = (n) => (n == null ? null : `${n}/5`);
 const best = pairs[0];
 const deepCuts = pairs.filter((p) => p.deepCut);
 
-const quick = `${title} pairs best with ${best.item.toLowerCase()}: ${best.reason.toLowerCase().replace(/\.$/, '')}. ` +
+// Lowercase the first letter only, and leave names like BLT and Reuben alone.
+const PROPER = /^([A-Z]{2}|Reuben|Philly|French|Italian|Swiss|Swedish|Korean|Chinese|Japanese|Vietnamese|Thai|Persian|Filipino|Turkish|Greek|Georgian|Indian|Spanish|Mexican|Cuban|German|Irish|Scotch|Cajun|Nashville|Sichuan|Montreal|Manchego|Gruy|Parmesan|Colby|Monterey|Muenster|Havarti|Stilton|Ritz|New York|Ethiopian|Lebanese|Moroccan|Peking|Polish)/;
+const midSentence = (s) => (PROPER.test(s) ? s : s.charAt(0).toLowerCase() + s.slice(1));
+const quick = `${title} pairs best with ${midSentence(best.item)}. ${best.reason} ` +
   `It is a ${flav.slice(0, 3).join(', ')} pour at ${b.proof} proof${usd ? `, around ${usd}` : ''}.`;
+
+const bodyLine = b.body >= 4 ? ' holds up to rich, fatty dishes'
+  : b.body > 2 ? ' works with rich dishes and light ones'
+  : ' is easy to overpower, so start with the lightest dish here';
 
 const related = bottles
   .filter((o) => o.slug !== b.slug)
@@ -92,9 +99,9 @@ const jsonld = { '@context': 'https://schema.org', '@type': 'FAQPage',
 
     <h2>How to think about pairing this bottle</h2>
     <p>
-      Most of these matches pick a dish that repeats one of the bottle's own notes. With
-      {flav[0]} leading and a body of {b.body}/5, {title}
-      {b.body >= 4 ? ' holds up to rich, fatty dishes' : ' is easy to overpower, so keep the plate on the lighter side'}.
+      Some of these foods repeat one of the bottle's own notes. Others are salty, tangy or rich
+      enough to contrast with it. With {flav[0]} leading and a body of {b.body}/5, {title}
+      {bodyLine}.
       {b.sweetness >= 4 ? ' The sweetness means dessert works better here than it does with drier pours.' : ''}
       {b.char_level >= 4 ? ' Heavy char rewards anything grilled or smoked.' : ''}
     </p>

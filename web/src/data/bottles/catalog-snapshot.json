@@ -1,5 +1,5 @@
 {
- "pulled": "2026-12-23",
+ "pulled": "2026-12-24",
  "bottles": {
   "45c8cc52": {
    "flavors": [
@@ -8,7 +8,20 @@
     "brown_sugar",
     "oak"
    ],
-   "pairings": []
+   "pairings": [
+    {
+     "item": "Jalapeño poppers",
+     "reason": "Brown sugar in the bourbon calms the jalapeño's bite nicely."
+    },
+    {
+     "item": "Blackberry cobbler",
+     "reason": "Tart, juicy berries give all that vanilla a lively contrast."
+    },
+    {
+     "item": "Korean spicy rice cakes",
+     "reason": "With chewy bites in fiery red sauce, caramel tastes extra welcome."
+    }
+   ]
   },
   "fff41840": {
    "flavors": [
@@ -17,7 +30,20 @@
     "baking_spice",
     "caramel"
    ],
-   "pairings": []
+   "pairings": [
+    {
+     "item": "Popcorn chicken",
+     "reason": "Honey in the bourbon works like a sweet dip for crispy chicken."
+    },
+    {
+     "item": "Manchego cheese with almonds",
+     "reason": "Against nutty, firm slices, the bourbon's citrus comes across nice and bright."
+    },
+    {
+     "item": "Spicy Ethiopian chicken stew",
+     "reason": "With so much red pepper heat, caramel sweetness makes a welcome cushion."
+    }
+   ]
   },
   "95a8e20f": {
    "flavors": [
@@ -26,7 +52,20 @@
     "cinnamon",
     "toffee"
    ],
-   "pairings": []
+   "pairings": [
+    {
+     "item": "Provolone",
+     "reason": "A mild, salty slice lets the bourbon's toffee come through clearly."
+    },
+    {
+     "item": "Sweet potato casserole",
+     "reason": "Cinnamon in the pour is a natural with soft, sugary sweet potatoes."
+    },
+    {
+     "item": "Candied ginger",
+     "reason": "Against all that oak, each chewy piece adds a spicy, sweet kick."
+    }
+   ]
   },
   "daf66d5a": {
    "flavors": [
@@ -35,7 +74,20 @@
     "dried_fruit",
     "oak"
    ],
-   "pairings": []
+   "pairings": [
+    {
+     "item": "Blueberry muffins",
+     "reason": "A blueberry muffin's jammy fruit goes nicely with this bourbon's honey."
+    },
+    {
+     "item": "Manchego with almonds",
+     "reason": "Nutty, salty bites set off the dried fruit in this bourbon."
+    },
+    {
+     "item": "Crispy Filipino pork belly",
+     "reason": "Under crackly skin, the rich pork welcomes this bourbon's sweet toffee."
+    }
+   ]
   },
   "efacbb96": {
    "flavors": [
@@ -44,7 +96,20 @@
     "corn",
     "white_pepper"
    ],
-   "pairings": []
+   "pairings": [
+    {
+     "item": "Caramel corn",
+     "reason": "You get the bourbon's corn and caramel again in every crunchy handful."
+    },
+    {
+     "item": "Sharp cheddar with apple slices",
+     "reason": "After a tangy bite of cheddar, the vanilla tastes smooth and sweet."
+    },
+    {
+     "item": "Salted burnt-caramel custard",
+     "reason": "Its dark, salted sugar gives the whiskey's mellow caramel a deeper edge."
+    }
+   ]
   },
   "e5aa0b1b": {
    "flavors": [
@@ -53,7 +118,20 @@
     "leather",
     "vanilla"
    ],
-   "pairings": []
+   "pairings": [
+    {
+     "item": "Barbecue meatballs",
+     "reason": "Sticky, smoky sauce gets extra depth from the bourbon's toasty oak."
+    },
+    {
+     "item": "Pound cake",
+     "reason": "With a buttery slice, the vanilla in this bourbon tastes fuller."
+    },
+    {
+     "item": "Rabbit stew",
+     "reason": "Its leather note is a natural match for rich, earthy rabbit."
+    }
+   ]
   },
   "324b20df": {
    "flavors": [
@@ -63,7 +141,20 @@
     "leather",
     "char"
    ],
-   "pairings": []
+   "pairings": [
+    {
+     "item": "Beef burrito",
+     "reason": "Juicy beef and melted cheese are hefty enough for the bold char."
+    },
+    {
+     "item": "Salted cashews",
+     "reason": "Their buttery salt rounds off the dry leather in each sip."
+    },
+    {
+     "item": "Maple bacon doughnut",
+     "reason": "Smoky bacon under maple glaze leads nicely into this bourbon's caramel."
+    }
+   ]
   },
   "f95ede6c": {
    "flavors": [
@@ -72,7 +163,20 @@
     "bread",
     "oak"
    ],
-   "pairings": []
+   "pairings": [
+    {
+     "item": "Oysters with brown butter",
+     "reason": "Nutty butter and toasted crumbs match the bready side of this bourbon."
+    },
+    {
+     "item": "Cream cheese and pepper jelly",
+     "reason": "A little pepper heat wakes up the soft honey in each sip."
+    },
+    {
+     "item": "Fig and prosciutto pizza",
+     "reason": "With jammy figs and salty ham, the bourbon's vanilla seems even rounder."
+    }
+   ]
   },
   "db0a8044": {
    "flavors": [
@@ -81,7 +185,20 @@
     "brown_butter",
     "honey"
    ],
-   "pairings": []
+   "pairings": [
+    {
+     "item": "Pimento cheese and crackers",
+     "reason": "Honey in the bourbon softens the tangy, salty bite of pimento."
+    },
+    {
+     "item": "Chicken and dumplings",
+     "reason": "A gentle 90 proof keeps the mild, buttery dumplings easy to taste."
+    },
+    {
+     "item": "Chewy Korean rice cakes",
+     "reason": "Their toasted, nutty soybean coating tastes great alongside brown butter notes."
+    }
+   ]
   },
   "0074941c": {
    "flavors": [
@@ -90,7 +207,20 @@
     "oak",
     "cinnamon"
    ],
-   "pairings": []
+   "pairings": [
+    {
+     "item": "Nachos",
+     "reason": "Melted cheese and crisp chips suit this bourbon's sweet caramel."
+    },
+    {
+     "item": "Cherry pie",
+     "reason": "Against the bourbon's vanilla, tart cherries taste bright and juicy."
+    },
+    {
+     "item": "Crispy Filipino pork belly",
+     "reason": "All that crackling fat is a fine match for cinnamon and oak."
+    }
+   ]
   },
   "d33f21c5": {
    "flavors": [
@@ -99,7 +229,20 @@
     "oak",
     "vanilla"
    ],
-   "pairings": []
+   "pairings": [
+    {
+     "item": "Loaded baked potato",
+     "reason": "Bacon and sour cream give this 114 proof heat something rich."
+    },
+    {
+     "item": "Apple slices with caramel",
+     "reason": "With tart, crisp fruit, the bottle's caramel stays lively instead of heavy."
+    },
+    {
+     "item": "Duck breast with cherry sauce",
+     "reason": "The dark, tangy cherries make a juicy partner for cinnamon and oak."
+    }
+   ]
   },
   "15defe6b": {
    "flavors": [
@@ -109,7 +252,20 @@
     "baking_spice",
     "cherry"
    ],
-   "pairings": []
+   "pairings": [
+    {
+     "item": "Pecan pie",
+     "reason": "Toasty nuts in each slice stand up to the bourbon's caramel."
+    },
+    {
+     "item": "Pork chops with apple chutney",
+     "reason": "Baking spice in the pour flatters tangy apples and juicy pork."
+    },
+    {
+     "item": "Goat cheese and honey",
+     "reason": "Against tart, creamy cheese, the cherry and honey notes taste brighter."
+    }
+   ]
   },
   "53ba62ef": {
    "flavors": [
@@ -119,7 +275,20 @@
     "citrus",
     "baking_spice"
    ],
-   "pairings": []
+   "pairings": [
+    {
+     "item": "Grilled ribeye with herb butter",
+     "reason": "Caramel in the bourbon adds sweetness to a charred, buttery ribeye."
+    },
+    {
+     "item": "Glazed doughnuts",
+     "reason": "After a sugary bite, sip slowly for easy honey and vanilla."
+    },
+    {
+     "item": "Jerk chicken",
+     "reason": "The bird's allspice and hot pepper team with the bourbon's baking spice."
+    }
+   ]
   },
   "9ad281fd": {
    "flavors": [
@@ -128,7 +297,20 @@
     "clove",
     "vanilla"
    ],
-   "pairings": []
+   "pairings": [
+    {
+     "item": "Cold pepperoni pizza",
+     "reason": "After zesty, greasy pepperoni, the whiskey's vanilla tastes mellow and sweet."
+    },
+    {
+     "item": "Pastrami on rye",
+     "reason": "Black pepper crust on the pastrami matches the bold rye spice."
+    },
+    {
+     "item": "Spicy North African lamb sausage",
+     "reason": "With juicy, peppery lamb, cinnamon and clove taste warm and fitting."
+    }
+   ]
   },
   "aec27b61": {
    "flavors": [
@@ -137,7 +319,20 @@
     "caramel",
     "cinnamon"
    ],
-   "pairings": []
+   "pairings": [
+    {
+     "item": "Margherita pizza",
+     "reason": "Charred crust and fresh mozzarella make an easygoing match for toasted oak."
+    },
+    {
+     "item": "Patty melt",
+     "reason": "Sweet griddled onions on this melt line up with the bourbon's caramel."
+    },
+    {
+     "item": "Fried sweet plantains",
+     "reason": "With their soft banana sweetness, a little cinnamon from the bourbon works wonderfully."
+    }
+   ]
   },
   "8b7365df": {
    "flavors": [
@@ -146,7 +341,20 @@
     "stewed_fruit",
     "leather"
    ],
-   "pairings": []
+   "pairings": [
+    {
+     "item": "Corned beef hash",
+     "reason": "Crispy, salty beef gives the leathery side something hearty to lean on."
+    },
+    {
+     "item": "Grapes",
+     "reason": "Each juicy bite is a fresh take on the stewed fruit."
+    },
+    {
+     "item": "Bacon-wrapped dates",
+     "reason": "With smoky bacon around a sweet date, deep oak gets delicious company."
+    }
+   ]
   },
   "76e468f9": {
    "flavors": [
@@ -155,7 +363,20 @@
     "bread",
     "vanilla"
    ],
-   "pairings": []
+   "pairings": [
+    {
+     "item": "Grilled cheese",
+     "reason": "Buttery toast and melted cheese go nicely with this bready bourbon."
+    },
+    {
+     "item": "Meat and cheese board",
+     "reason": "Against salty cured meat, the honey in your pour tastes like glaze."
+    },
+    {
+     "item": "Fried plantains",
+     "reason": "Their browned, sweet edges taste a lot like this bourbon's caramel."
+    }
+   ]
   },
   "255df63d": {
    "flavors": [
@@ -165,7 +386,20 @@
     "baking_spice",
     "cherry"
    ],
-   "pairings": []
+   "pairings": [
+    {
+     "item": "Loaded potato skins",
+     "reason": "Crisp bacon adds smoky salt against this bourbon's sweet caramel."
+    },
+    {
+     "item": "Fresh cherries",
+     "reason": "Juicy and tart, they freshen up the darker cherry in this bourbon."
+    },
+    {
+     "item": "Nutty French cheese with walnuts",
+     "reason": "With its firm, mellow bite, this wedge flatters the toasty oak."
+    }
+   ]
   },
   "0251afbb": {
    "flavors": [
@@ -174,7 +408,20 @@
     "oak",
     "mint"
    ],
-   "pairings": []
+   "pairings": [
+    {
+     "item": "Beef chili",
+     "reason": "Rye spice stays lively beside a thick, meaty bowl of chili."
+    },
+    {
+     "item": "Dill pickles",
+     "reason": "Between sips, a sour, crunchy bite makes the mint seem cooler."
+    },
+    {
+     "item": "Korean grilled beef",
+     "reason": "The sweet char on this beef works nicely with clove and oak."
+    }
+   ]
   },
   "4864e0c6": {
    "flavors": [
@@ -183,7 +430,20 @@
     "vanilla",
     "oak"
    ],
-   "pairings": []
+   "pairings": [
+    {
+     "item": "Gingersnaps",
+     "reason": "Warm ginger spice in each crisp cookie gets rounder with vanilla."
+    },
+    {
+     "item": "Irish cheddar with oat crackers",
+     "reason": "Sharp, tangy cheddar tastes mellower beside this bourbon's soft caramel."
+    },
+    {
+     "item": "Spicy Korean rice cakes",
+     "reason": "For chili fans, corn sweetness goes nicely with the sticky red sauce."
+    }
+   ]
   },
   "6f5c8955": {
    "flavors": [
@@ -195,16 +455,16 @@
    ],
    "pairings": [
     {
-     "item": "Grilled pork chops with apple chutney",
-     "reason": "Wheat's honeyed sweetness echoes the fruit and caramelized pork."
-    },
-    {
      "item": "Almond croissant",
-     "reason": "Buttery pastry mirrors the soft wheat grain and vanilla."
+     "reason": "Toasted almonds make a nutty partner for the whiskey's soft caramel."
     },
     {
-     "item": "Iced coffee with cream",
-     "reason": "Light body and baking spice complement cold brew's smoothness."
+     "item": "Grilled pork chops with apple chutney",
+     "reason": "Tart apple on juicy pork keeps this honeyed pour lively."
+    },
+    {
+     "item": "Smoked trout on crackers",
+     "reason": "Against smoky, salty fish, the vanilla comes across soft and sweet."
     }
    ]
   },
@@ -215,7 +475,20 @@
     "leather",
     "baking_spice"
    ],
-   "pairings": []
+   "pairings": [
+    {
+     "item": "French dip",
+     "reason": "With salty beef and warm jus, the leathery oak tastes right."
+    },
+    {
+     "item": "Ginger cake",
+     "reason": "Its warm ginger brings out the baking spice in this bourbon."
+    },
+    {
+     "item": "Korean braised short ribs",
+     "reason": "Fatty, tender beef gives this bourbon's dark fruit a savory partner."
+    }
+   ]
   },
   "640bf4f0": {
    "flavors": [
@@ -225,7 +498,20 @@
     "leather",
     "oak"
    ],
-   "pairings": []
+   "pairings": [
+    {
+     "item": "BLT",
+     "reason": "Smoky bacon and juicy tomato cut through all that caramel."
+    },
+    {
+     "item": "Barbecue meatballs",
+     "reason": "With a tangy glaze, these make the oak taste nice and mellow."
+    },
+    {
+     "item": "Korean honey ginger cookies",
+     "reason": "Ginger adds a little zing to the bourbon's smooth vanilla sweetness."
+    }
+   ]
   },
   "f38149d1": {
    "flavors": [
@@ -234,7 +520,20 @@
     "baking_spice",
     "dark_fruit"
    ],
-   "pairings": []
+   "pairings": [
+    {
+     "item": "Barbecue chicken",
+     "reason": "Sticky, smoky sauce on the chicken draws out this bourbon's baking spice."
+    },
+    {
+     "item": "Mixed nuts",
+     "reason": "A handful of roasty nuts makes the vanilla seem rounder."
+    },
+    {
+     "item": "Taiwanese pineapple cake",
+     "reason": "With buttery crust and tangy filling, it flatters the bourbon's dark fruit."
+    }
+   ]
   },
   "4a94b2d6": {
    "flavors": [
@@ -243,7 +542,20 @@
     "baking_spice",
     "oak"
    ],
-   "pairings": []
+   "pairings": [
+    {
+     "item": "Kettle chips",
+     "reason": "Crunchy salted potato makes a lively contrast to this bourbon's sweet caramel."
+    },
+    {
+     "item": "Aged cheddar with honey",
+     "reason": "Sharp cheese and sticky honey have enough punch for the firm oak."
+    },
+    {
+     "item": "Warm brown butter almond cake",
+     "reason": "With nutty, buttery crumb, each bite brings out the gentle baking spice."
+    }
+   ]
   },
   "40c43c73": {
    "flavors": [
@@ -252,7 +564,20 @@
     "oak",
     "vanilla"
    ],
-   "pairings": []
+   "pairings": [
+    {
+     "item": "Ripe banana",
+     "reason": "Its soft, mellow sweetness is a lot like this pour's banana."
+    },
+    {
+     "item": "Smoked chicken",
+     "reason": "Gentle smoke on mild meat lets the oak come through clearly."
+    },
+    {
+     "item": "Plantain caramelized in brown butter",
+     "reason": "Browned butter gives sweet plantain a nutty side for the whiskey's vanilla."
+    }
+   ]
   },
   "757664a9": {
    "flavors": [
@@ -261,7 +586,20 @@
     "dark_fruit",
     "citrus"
    ],
-   "pairings": []
+   "pairings": [
+    {
+     "item": "Caramel corn",
+     "reason": "The crunchy candy coating tastes like a cousin of this bourbon's caramel."
+    },
+    {
+     "item": "Hard salami",
+     "reason": "Citrus in the bourbon cuts through each rich, peppery slice."
+    },
+    {
+     "item": "Burnt-caramel custard with miso",
+     "reason": "A little salty miso makes the bourbon's dark fruit seem brighter."
+    }
+   ]
   },
   "7e80a479": {
    "flavors": [
@@ -270,7 +608,20 @@
     "oak",
     "caramel"
    ],
-   "pairings": []
+   "pairings": [
+    {
+     "item": "Cold pepperoni pizza",
+     "reason": "Each greasy pepperoni slice gets a dry kick from rye spice."
+    },
+    {
+     "item": "Pastrami on rye",
+     "reason": "The meat's peppered crust matches the whiskey's own black pepper bite."
+    },
+    {
+     "item": "Orange marmalade on toast",
+     "reason": "Against bittersweet orange peel, the caramel here comes across rounder."
+    }
+   ]
   },
   "2664f0d9": {
    "flavors": [
@@ -279,7 +630,20 @@
     "oak",
     "vanilla"
    ],
-   "pairings": []
+   "pairings": [
+    {
+     "item": "Roast beef sandwich",
+     "reason": "Juicy, savory beef gives the oak in this bourbon a hearty backdrop."
+    },
+    {
+     "item": "Strawberry shortcake",
+     "reason": "Ripe berries and cream line up with the fruit and vanilla here."
+    },
+    {
+     "item": "Spicy Korean rice cakes",
+     "reason": "After the chewy, sweet heat, this bourbon's cinnamon keeps the warmth going."
+    }
+   ]
   },
   "bce5cf04": {
    "flavors": [
@@ -288,7 +652,20 @@
     "rye_spice",
     "cinnamon"
    ],
-   "pairings": []
+   "pairings": [
+    {
+     "item": "Barbecue meatballs",
+     "reason": "Sweet, tangy sauce on the meatballs suits this bourbon's cherry flavor."
+    },
+    {
+     "item": "Muenster cheese",
+     "reason": "With mild, creamy Muenster, the rye spice comes through nice and clear."
+    },
+    {
+     "item": "Roast pheasant",
+     "reason": "Cinnamon warmth adds a cozy kick to pheasant's rich, earthy meat."
+    }
+   ]
   },
   "9c424c42": {
    "flavors": [
@@ -297,7 +674,20 @@
     "oak",
     "caramel"
    ],
-   "pairings": []
+   "pairings": [
+    {
+     "item": "Pepper jack cheese",
+     "reason": "Creamy, peppery cheese makes a lively contrast to the smooth caramel."
+    },
+    {
+     "item": "Spice cake",
+     "reason": "Cinnamon and nutmeg in the cake match this bourbon's baking spice."
+    },
+    {
+     "item": "Blackened catfish",
+     "reason": "With a bold, charred crust, the fish stands up to oak."
+    }
+   ]
   },
   "9164c30c": {
    "flavors": [
@@ -306,7 +696,20 @@
     "oak",
     "tobacco"
    ],
-   "pairings": []
+   "pairings": [
+    {
+     "item": "Cream cheese and pepper jelly",
+     "reason": "Cool cream cheese and sweet pepper jelly soften this bold spice."
+    },
+    {
+     "item": "Reuben",
+     "reason": "Fatty corned beef gives all that oak something hearty to grab."
+    },
+    {
+     "item": "Korean soybean paste stew",
+     "reason": "Against a salty, savory broth, the bourbon's caramel comes across sweeter."
+    }
+   ]
   },
   "49c9799d": {
    "flavors": [
@@ -317,7 +720,7 @@
    ],
    "pairings": [
     {
-     "item": "Aged Gouda waffle cone",
+     "item": "Aged Gouda",
      "reason": "Against nutty, salted Gouda, the vanilla comes across extra sweet."
     },
     {
@@ -337,7 +740,20 @@
     "oak",
     "pepper"
    ],
-   "pairings": []
+   "pairings": [
+    {
+     "item": "Bologna",
+     "reason": "Rye spice and pepper give mild, fatty bologna a welcome kick."
+    },
+    {
+     "item": "Gingersnaps",
+     "reason": "After the cookie's ginger heat, mint from this rye feels cool."
+    },
+    {
+     "item": "Vietnamese grilled pork with noodles",
+     "reason": "That smoky char on the pork stands up to firm oak."
+    }
+   ]
   },
   "489fa9a1": {
    "flavors": [
@@ -347,7 +763,20 @@
     "honey",
     "baking_spice"
    ],
-   "pairings": []
+   "pairings": [
+    {
+     "item": "Sweet and sour pork",
+     "reason": "The tangy glaze on the pork livens up this bourbon's honey."
+    },
+    {
+     "item": "Muenster cheese",
+     "reason": "Mild, creamy slices let the vanilla and oak come through clearly."
+    },
+    {
+     "item": "Korean grilled beef",
+     "reason": "With charred, sweet edges, this beef is great beside caramel and spice."
+    }
+   ]
   },
   "4ff8c9be": {
    "flavors": [
@@ -357,7 +786,20 @@
     "baking_spice",
     "cream"
    ],
-   "pairings": []
+   "pairings": [
+    {
+     "item": "Honey-glazed pork chops",
+     "reason": "A sticky glaze on the chop matches this bourbon's honey sweetness."
+    },
+    {
+     "item": "Vanilla bean crème brûlée",
+     "reason": "Crackly burnt sugar on top leads straight into the pour's caramel."
+    },
+    {
+     "item": "Greek spinach and feta pie",
+     "reason": "With salty feta and flaky pastry, the creamy sweetness gets a contrast."
+    }
+   ]
   },
   "6f4c3679": {
    "flavors": [
@@ -366,7 +808,20 @@
     "oak",
     "vanilla"
    ],
-   "pairings": []
+   "pairings": [
+    {
+     "item": "Barbecue beef sandwich",
+     "reason": "Smoky sauce on the beef gets a mellow partner in caramel."
+    },
+    {
+     "item": "Apple turnovers",
+     "reason": "This bourbon's stone fruit is a natural match for baked apple."
+    },
+    {
+     "item": "Pork tamales",
+     "reason": "Around savory pork, sweet corn dough welcomes the oak and vanilla."
+    }
+   ]
   },
   "3551e944": {
    "flavors": [
@@ -375,7 +830,20 @@
     "oak",
     "vanilla"
    ],
-   "pairings": []
+   "pairings": [
+    {
+     "item": "Meatloaf",
+     "reason": "The sweet tomato glaze on top goes nicely with mellow caramel."
+    },
+    {
+     "item": "Cheese crackers",
+     "reason": "Crunchy, sharp and cheesy, they make a tasty contrast to cornbread sweetness."
+    },
+    {
+     "item": "Grilled peaches",
+     "reason": "Smoky char on juicy fruit works beside the oak and vanilla."
+    }
+   ]
   },
   "986b3e78": {
    "flavors": [
@@ -406,7 +874,20 @@
     "rye_spice",
     "oak"
    ],
-   "pairings": []
+   "pairings": [
+    {
+     "item": "Corn nuts",
+     "reason": "Big salt and crunch hold their own against the sturdy oak."
+    },
+    {
+     "item": "Pumpkin pie",
+     "reason": "The filling's cinnamon and nutmeg fit neatly beside the rye spice."
+    },
+    {
+     "item": "Gumbo",
+     "reason": "A dark, smoky roux has enough heft for this 101 proof."
+    }
+   ]
   },
   "0ec5f889": {
    "flavors": [
@@ -415,7 +896,20 @@
     "caramel",
     "spice"
    ],
-   "pairings": []
+   "pairings": [
+    {
+     "item": "Beef chili",
+     "reason": "Warm chili seasoning builds on the bold spice in this bourbon."
+    },
+    {
+     "item": "Butter toffee",
+     "reason": "Each buttery, crunchy piece draws the bourbon's caramel forward."
+    },
+    {
+     "item": "Duck breast with cherry sauce",
+     "reason": "With rich duck and tart cherries, the honey never turns heavy."
+    }
+   ]
   },
   "fea36c32": {
    "flavors": [
@@ -424,7 +918,20 @@
     "pepper",
     "caramel"
    ],
-   "pairings": []
+   "pairings": [
+    {
+     "item": "BLT",
+     "reason": "Smoky bacon makes a salty partner for the bourbon's caramel sweetness."
+    },
+    {
+     "item": "Spice cake",
+     "reason": "Cinnamon in the cake sits nicely beside this bourbon's peppery kick."
+    },
+    {
+     "item": "Beef Wellington",
+     "reason": "Earthy mushrooms around tender beef match the depth of leather and oak."
+    }
+   ]
   },
   "24321ccd": {
    "flavors": [
@@ -433,7 +940,20 @@
     "char",
     "tobacco"
    ],
-   "pairings": []
+   "pairings": [
+    {
+     "item": "Aged Parmesan with honey",
+     "reason": "Sticky honey over nutty cheese draws out the bourbon's caramel."
+    },
+    {
+     "item": "Loaded baked potato",
+     "reason": "Bacon and sour cream make a rich cushion for 110 proof."
+    },
+    {
+     "item": "Cambodian pepper beef with lime sauce",
+     "reason": "Black pepper and tart lime cut through heavy oak and char."
+    }
+   ]
   },
   "83983fc7": {
    "flavors": [
@@ -443,7 +963,20 @@
     "baking_spice",
     "char"
    ],
-   "pairings": []
+   "pairings": [
+    {
+     "item": "Brisket burnt ends",
+     "reason": "Smoky, crusty edges on the beef match the bourbon's deep char."
+    },
+    {
+     "item": "Fresh pears",
+     "reason": "Crisp, juicy slices make a fresh partner for all that caramel."
+    },
+    {
+     "item": "Korean soybean paste stew",
+     "reason": "This bourbon's oak is sturdy enough for the stew's earthy depth."
+    }
+   ]
   },
   "ccc7b899": {
    "flavors": [
@@ -452,7 +985,20 @@
     "oak",
     "dark_fruit"
    ],
-   "pairings": []
+   "pairings": [
+    {
+     "item": "Pastrami on rye",
+     "reason": "Pastrami's smoky, peppery crust goes right along with this bourbon's char."
+    },
+    {
+     "item": "Pumpkin pie",
+     "reason": "A spiced slice brings out the dark fruit in this bourbon."
+    },
+    {
+     "item": "Korean soybean stew",
+     "reason": "With such a deep, funky broth, the leathery oak has sturdy company."
+    }
+   ]
   },
   "a492adc9": {
    "flavors": [
@@ -460,7 +1006,20 @@
     "caramel",
     "honey"
    ],
-   "pairings": []
+   "pairings": [
+    {
+     "item": "Ranch snack mix",
+     "reason": "Crunchy, salty bites make the honey in this bourbon stand out."
+    },
+    {
+     "item": "Chicken enchiladas",
+     "reason": "This bourbon's caramel sweetness is a nice break from tangy sauce."
+    },
+    {
+     "item": "Warm brown butter cake",
+     "reason": "With nutty, toasted butter in each bite, the vanilla seems fuller."
+    }
+   ]
   },
   "3caac8d6": {
    "flavors": [
@@ -469,7 +1028,20 @@
     "toasted_spice",
     "oak"
    ],
-   "pairings": []
+   "pairings": [
+    {
+     "item": "Roast chicken",
+     "reason": "Crisp browned skin is a natural with the toasted spice and oak."
+    },
+    {
+     "item": "Spinach artichoke dip",
+     "reason": "Creamy, cheesy bites make a salty setup for the bourbon's caramel."
+    },
+    {
+     "item": "Vietnamese pork sandwich",
+     "reason": "Sweet grilled pork and tangy pickles go nicely with vanilla notes."
+    }
+   ]
   },
   "3402d2a9": {
    "flavors": [
@@ -478,7 +1050,20 @@
     "toffee",
     "baking_spice"
    ],
-   "pairings": []
+   "pairings": [
+    {
+     "item": "Kettle corn",
+     "reason": "A sweet, salty crunch makes the bourbon's toffee stand out."
+    },
+    {
+     "item": "Grilled cheese",
+     "reason": "Gooey, buttery cheese cushions the proof so honey comes through."
+    },
+    {
+     "item": "Duck breast with plum glaze",
+     "reason": "Tart plum cuts through rich duck while baking spice lingers."
+    }
+   ]
   },
   "743c62d2": {
    "flavors": [
@@ -508,7 +1093,20 @@
     "floral",
     "vanilla"
    ],
-   "pairings": []
+   "pairings": [
+    {
+     "item": "Popcorn chicken with honey",
+     "reason": "A honey dip on crunchy chicken matches this bourbon's gentle sweetness."
+    },
+    {
+     "item": "Peaches with honey",
+     "reason": "Juicy fruit and sticky honey bring out the soft floral side."
+    },
+    {
+     "item": "Crispy Vietnamese pancake with herbs",
+     "reason": "With fresh leaves wrapped around each bite, the bourbon's mint feels natural."
+    }
+   ]
   },
   "8f3f25cc": {
    "flavors": [
@@ -517,7 +1115,20 @@
     "oak",
     "vanilla"
    ],
-   "pairings": []
+   "pairings": [
+    {
+     "item": "Pimento cheese and crackers",
+     "reason": "Creamy, tangy pimento cheese softens the heat around this bourbon's oak."
+    },
+    {
+     "item": "Salted caramels",
+     "reason": "The salt on these chews sharpens the bottle's own caramel flavor."
+    },
+    {
+     "item": "Roast pheasant",
+     "reason": "With mildly gamey meat like this, fruit and vanilla add gentle sweetness."
+    }
+   ]
   },
   "f5a089bf": {
    "flavors": [
@@ -526,7 +1137,20 @@
     "tobacco",
     "dark_fruit"
    ],
-   "pairings": []
+   "pairings": [
+    {
+     "item": "Nachos",
+     "reason": "Melted cheese gives this bold bourbon's caramel a salty, creamy cushion."
+    },
+    {
+     "item": "Dried cherries",
+     "reason": "Chewy, tart fruit draws out the dark fruit already in Booker's."
+    },
+    {
+     "item": "Jambalaya",
+     "reason": "With smoky, spicy rice, the tobacco and oak get sturdy company."
+    }
+   ]
   }
  }
 }
