@@ -8,6 +8,9 @@ set -euo pipefail
 
 cd "$(dirname "$0")/.."
 
+# Article dates are plain days. Built in US time they print one day early.
+export TZ=UTC
+
 echo "==> Building Astro site"
 npm run build
 
