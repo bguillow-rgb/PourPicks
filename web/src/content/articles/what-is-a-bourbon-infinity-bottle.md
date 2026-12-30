@@ -17,7 +17,7 @@ relatedSlugs:
   - "what-is-a-bourbon-tasting-journal"
   - "what-is-white-dog-whiskey"
   - "how-bourbon-is-made"
-  - "how-to-get-on-a-bourbon-allocation-list"
+  - "how-to-find-your-bourbon-style"
 faqs:
   - q: "Can I mix different whiskey styles in one infinity bottle?"
     a: "You can, but most collectors keep one style per bottle, all bourbon, all rye, or all Scotch, so dominant flavors (peat, heavy spice) don't hijack the blend. If you want to experiment with mixed styles, start a separate test bottle first."
